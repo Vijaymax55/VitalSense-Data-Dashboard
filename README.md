@@ -1,6 +1,14 @@
-# GOD — Grow Own Data
+# GOD - Grow Own Data
 
-> Operational dashboard for live piezoelectric sensor data collection, model accuracy tracking, and session monitoring — built during the Blusim contactless vital prediction research.
+**Live piezoelectric sensor dashboard, S3 data downloader and accuracy tracker for contactless vital prediction.**
+
+Part of the BluSim contactless health monitoring system. See [contactless-vital-predictor](https://github.com/Vijaymax55/contactless-vital-predictor) for the full story.
+
+- Author: [Vijay Prakash](https://github.com/Vijaymax55)
+
+---
+
+> Operational dashboard for live piezoelectric sensor data collection, model accuracy tracking, and session monitoring - built during the Blusim contactless vital prediction research.
 
 ---
 
@@ -19,8 +27,8 @@ GOD (Grow Own Data) is the data collection and monitoring layer of the Blusim sy
 
 | File | Role |
 |---|---|
-| `dashboard_script.py` | Dash web app — plots raw piezo channels and per-session model accuracy |
-| `execution.py` | Orchestrator — launches dashboard, S3 downloader, and accuracy tracker as parallel processes |
+| `dashboard_script.py` | Dash web app - plots raw piezo channels and per-session model accuracy |
+| `execution.py` | Orchestrator - launches dashboard, S3 downloader, and accuracy tracker as parallel processes |
 | `mat_data_get.py` | Downloads hourly piezo CSV files (21:00–09:00) from AWS S3 for a given date |
 | `accuracy_csv.py` | Reads Apple Watch export and logs per-session accuracy metrics to CSV |
 | `files_git.py` | Monitors the git repo for new model commits and tracks diffs |
@@ -32,7 +40,7 @@ GOD (Grow Own Data) is the data collection and monitoring layer of the Blusim sy
 
 1. Add a `conf/` folder (not committed) containing:
    - AWS S3 credentials and bucket config
-   - `path.py` — set `video_path` to your NAS storage path
+   - `path.py` - set `video_path` to your NAS storage path
 
 2. Install dependencies:
    ```bash
@@ -57,6 +65,6 @@ GOD (Grow Own Data) is the data collection and monitoring layer of the Blusim sy
 
 This dashboard is the data collection component of a larger system:
 
-- **GOD** (this repo) — live data dashboard and collection
-- **sleep_cycle** — sleep stage prediction model (v1)
-- **contactless-vital-predictor** — full production ML pipeline (signal processing, deep learning, REST API)
+- **GOD** (this repo) - live data dashboard and collection
+- **sleep_cycle** - sleep stage prediction model (v1)
+- **contactless-vital-predictor** - full production ML pipeline (signal processing, deep learning, REST API)
