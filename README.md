@@ -2,7 +2,7 @@
 
 **Live piezoelectric sensor dashboard, S3 data downloader and accuracy tracker for contactless vital prediction.**
 
-Part of the BluSim contactless health monitoring system. See [contactless-vital-predictor](https://github.com/Vijaymax55/contactless-vital-predictor) for the full story.
+Part of the BluSim contactless health monitoring system. See [VitalSense-Contactless-Health-AI](https://github.com/Vijaymax55/VitalSense-Contactless-Health-AI) for the full story.
 
 - Author: [Vijay Prakash](https://github.com/Vijaymax55)
 
