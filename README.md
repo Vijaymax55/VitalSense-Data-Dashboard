@@ -32,19 +32,19 @@ GOD (Grow Own Data) is the data collection and monitoring layer of the Blusim sy
 | `mat_data_get.py` | Downloads hourly piezo CSV files (21:00–09:00) from AWS S3 for a given date |
 | `accuracy_csv.py` | Reads Apple Watch export and logs per-session accuracy metrics to CSV |
 | `files_git.py` | Monitors the git repo for new model commits and tracks diffs |
-| `requirement.txt` | Python dependencies |
+| `requirements.txt` | Python dependencies |
 
 ---
 
 ## Setup
 
 1. Add a `conf/` folder (not committed) containing:
-   - AWS S3 credentials and bucket config
-   - `path.py` - set `video_path` to your NAS storage path
+   - `config.py` - AWS S3 credentials and bucket config (`app_cfg`, `sid`)
+   - `paths.py` - set `data_path`, `video_path` and `repo_path`
 
 2. Install dependencies:
    ```bash
-   pip install -r requirement.txt
+   pip install -r requirements.txt
    ```
 
 3. Run the dashboard:
@@ -57,7 +57,7 @@ GOD (Grow Own Data) is the data collection and monitoring layer of the Blusim sy
 
 ## Folder Structure
 
-![Folder structure](https://github.com/blusim/god/blob/e931718a8f9ba1c4a20ca67396faa1020b168854/folder/folder_path.png)
+![Folder structure](folder/folder_path.png)
 
 ---
 
