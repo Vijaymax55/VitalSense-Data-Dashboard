@@ -1,0 +1,12 @@
+dash
+dash-daq
+dash-bootstrap-components
+torch
+opencv-python
+ultralytics
+scikit-learn
+pytesseract
+pandas
+plotly
+urllib3
+simplejson
